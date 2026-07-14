@@ -35,9 +35,6 @@ core
 core.*
 date
 leapseconds
-tzdir.h
 tzselect
-version
-version.h
 zdump
 zic
