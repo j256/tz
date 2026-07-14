@@ -1093,7 +1093,7 @@ news.ck: NEWS
 clean_misc:
 		rm -fr *.ckd *.dir
 		rm -f *.ck *.core *.o *.out *.t core core.* \
-		  date tzdir.h tzselect version.h zdump zic libtz.a
+		  date tzdir.h tzselect version.h zdump zic libtz.a version
 clean:		clean_misc
 		rm -fr tzdb-*/
 		rm -f *.zi $(TZS_NEW)
